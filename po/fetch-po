@@ -1,4 +1,4 @@
-#! /bin/sh
+#!/sw/bash/bin/sh
 # Script for fetching the PO files, produced by translators, from a
 # translations project's site on the internet, to the current directory.
 #
